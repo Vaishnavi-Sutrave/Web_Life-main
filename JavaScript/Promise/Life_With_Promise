@@ -188,10 +188,6 @@ async function processOrder() {
 processOrder();
 
 
-function()
-{
-    console.log();
-    
-}
+
 
 
