@@ -33,16 +33,12 @@
 //& cube of the array
 // let array = [1,2,3,4,5]
 // let result= array.map(x=> x**3)
-// console.log(result);
-
-//? [ 1, 8, 27, 64, 125 ]
+// console.log(result);//[ 1, 8, 27, 64, 125 ]
 
 //& square
 // let array= [1,2,3,4,5]
 // let result = array.map(item=> item*2)
-// console.log(result);
-
-//? [ 2, 4, 6, 8, 10 ]
+// console.log(result);//[ 2, 4, 6, 8, 10 ]
 
 
 // let array=[1,2,3,4,5,6,7,8,9,10]
@@ -101,10 +97,10 @@
 
 
 //~ filter strings that startwith char 'r' from an array.
-// arr = ['raj', 'somu', 'rani', 'Anshh','rohan sir']
+// arr = ['raj', 'somu', 'rani', 'Anshh']
 // let result = arr.filter((x) => x.startsWith('r'))
 // console.log(result);
-//? [ 'raj', 'rani', 'rohan sir' ]
+//? [ 'raj', 'rani' ]
 
 //~ filter out empty strings from an array
 // let arr= ['','','raj','rani']
@@ -112,7 +108,7 @@
 // console.log(result);
 //? [ 'raj', 'rani' ]
 
-//~ filter strings includes(contain) char 'a' from an array.
+//~ filter strings includes(contain)  char 'a' from an array.
 // let arr = ['lax', 'ashh','ansh','raj','deepthi','shruu']
 // let result= arr.filter((x)=>x.includes('a'))
 // console.log(result);
@@ -122,7 +118,7 @@
 // let arr = [23,34,45,76,52,34]
 // let result = arr.filter((x)=>x.toString().includes(5))
 // console.log(result);
-//? [ 45, 52 ]
+// [ 45, 52 ]
 
 
 //! reduce()--> method executes a reducer function on each element of array, resulting in a single output. 

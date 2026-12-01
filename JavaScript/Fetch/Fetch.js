@@ -9,18 +9,18 @@
 
 
 
-let data=fetch('https://api.github.com/users')
-  .then((result) => {
-    return result.json()
-  })
-  .then((finalData)=>{
-    console.log(finalData);
-  })
-  .catch((err)=>
-{
-    console.log(err);
+// let data=fetch('https://api.github.com/users')
+//   .then((result) => {
+//     return result.json()
+//   })
+//   .then((finalData)=>{
+//     console.log(finalData);
+//   })
+//   .catch((err)=>
+// {
+//     console.log(err);
     
-})
+// })
 
 //Handling using async and await
 // async function Handling(){
@@ -58,5 +58,3 @@ function handling()
     })
 }
 handling()
-
-

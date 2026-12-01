@@ -1,4 +1,4 @@
-let data=fetch('http://fakestoreapi.com/products')
+let data=fetch('ghttp://fakestoreapi.com/products')
     .then((result) => {
     return result.json()
   })
