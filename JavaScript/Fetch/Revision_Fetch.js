@@ -9,10 +9,8 @@ let data=fetch('ghttp://fakestoreapi.com/products')
 {
     console.log(err);
     
-})
-
+}) 
 //async 
-
 async function handling()
 {
     try{
