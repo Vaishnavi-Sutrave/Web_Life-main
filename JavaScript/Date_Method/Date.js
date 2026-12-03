@@ -26,7 +26,7 @@
 let date=new Date()
 date.setDate(3)
 console.log(date);
-date.setFullYear
+date.setFullYear 
 
 
 
