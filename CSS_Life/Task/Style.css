@@ -1,0 +1,93 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #e8edf3;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+.card {
+    width: 320px;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+
+
+.card-header {
+    background-color: #245b91;
+    color: white;
+    padding: 25px;
+}
+
+.card-header h2 {
+    font-size: 22px;
+}
+
+.card-header p {
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+
+.profile {
+    margin-top: -10px;
+    display: flex;
+    justify-content: center;
+}
+
+.profile img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    outline: 3px solid #245b91;
+}
+
+
+
+.name {
+    margin-top: 15px;
+    color: #245b91;
+    font-size: 23px;
+}
+
+.role {
+    color: gray;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+
+.details {
+    text-align: left;
+    padding: 20px;
+    margin-top: 10px;
+}
+
+.details p {
+    font-size: 13px;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+
+.card-footer {
+    background-color: #245b91;
+    color: white;
+    padding: 12px;
+    font-size: 11px;
+}

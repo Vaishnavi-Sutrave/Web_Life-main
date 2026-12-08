@@ -53,18 +53,18 @@
 // console.log(obj2);   //?{ name: 'somu', age: 100 } (it will effect both bcz reference will be same)
 
 // ~closure--> access the data from outerfun that to after destroying the outer function that process called as 'closure',bcz that is in closure environment
-// function outerfunction() {
+function outerfunction() {
 
-//     console.log("outerfunction execution started");
+    console.log("outerfunction execution started");
 
-//     let impData = 10
-//     function innerFunction() {
-//         console.log("innerFunction exe started");
-//         console.log("accesing outerfunction value:" + impData); //? closure
-//         console.log("innerFunction exe ended");
-//     }
-//     console.log("outererfunction exec ended");
-//     return innerFunction
-// }
-// let result = outerfunction()
-// result()
+    let impData = 10
+    function innerFunction() {
+        console.log("innerFunction exe started");
+        console.log("accesing outerfunction value:" + impData); //? closure
+        console.log("innerFunction exe ended"); 
+    }
+    console.log("outererfunction exec ended");
+    return innerFunction
+}
+let result = outerfunction()
+result()     

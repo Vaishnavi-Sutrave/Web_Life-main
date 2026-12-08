@@ -15,3 +15,4 @@ let {first_name,IsLoggedIn,last_name}=userData
 let {first_name:fn,IsLoggedIn:is,last_name:ln}=userData
 console.log(first_name);
 console.log(ln);
+ 
