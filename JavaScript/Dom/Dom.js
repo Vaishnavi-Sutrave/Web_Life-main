@@ -37,7 +37,7 @@ let section=document.getElementsByTagName('section')[0]
 
 // console.log(section.innerHTML);
 
-section.innerHTML='<h2>Vaishnavi</h2>'    ///whatever the data we have placed it doesnt display in place of that what we add in js that gets displayed
+section.innerHTML='<h2>Vaishnavi</h2>'    ///whatever the data we have placed it doesnt display in place of that what we add in js that gets displayed 
 
 
 
