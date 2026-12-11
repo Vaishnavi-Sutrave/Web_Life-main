@@ -5,7 +5,7 @@
 //Dom Manipulation
 //1.Selecting html elements
 
-//i. geteElementById()
+//i. getElementById()
 // let heading=document.getElementById('head')
 // console.log(heading);
 
@@ -83,13 +83,44 @@
 // document.body.append(head)
 
 //creating video
-let video=document.createElement("video")
-video.setAttribute("src","https://cdn.pixabay.com/video/2026/10/22/384550_large.mp4")
-video.setAttribute("muted","")
-video.setAttribute("loop","")
-video.setAttribute("controls","")
+// let video=document.createElement("video")
+// video.setAttribute("src","https://cdn.pixabay.com/video/2026/10/22/384550_large.mp4" )
+// video.setAttribute("muted","")
+// video.setAttribute("loop","")
+// video.setAttribute("controls","")
+// video.style.height='450px'
+// video.style.width='450px'
 
-document.body.append(video)
+// document.body.append(video)
+
+
+
+
+// Creating video element
+let video = document.createElement("video");
+
+// First source
+let src1 = document.createElement("source");
+
+src1.setAttribute("src", "https://cdn.pixabay.com/video/2026/11/09/388064_large.mp4");
+src1.setAttribute("type", "video/mp4");
+
+// Second source
+let src2 = document.createElement("source");
+
+src2.setAttribute("src", "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4");
+src2.setAttribute("type", "video/mp4");
+
+// Appending sources
+video.append(src1);
+video.append(src2);
+
+// Video attributes
+video.setAttribute("controls", "");
+video.setAttribute("width", "500");
+
+// Appending video
+document.body.append(video);// No newline at end of file
 
 
 
