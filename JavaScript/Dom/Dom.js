@@ -94,8 +94,6 @@
 // document.body.append(video)
 
 
-
-
 // Creating video element
 let video = document.createElement("video");
 
