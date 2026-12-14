@@ -71,18 +71,52 @@
 
 //LOCATION OBJECT
 
-console.log(location.href);
-console.log(location.pathname);
-console.log(location.host);
-console.log(location.hostname);
-console.log(location.port);
+// console.log(location.href);
+// console.log(location.pathname);
+// console.log(location.host);
+// console.log(location.hostname);
+// console.log(location.port);
 
-//loaction.assign("https://www.google.com")
+// //loaction.assign("https://www.google.com")
 
-function handlereload()
-{
-    location.reload()
-}
+// function handlereload()
+// {
+//     location.reload()
+// }
+
+
+//HISTROY OBJECT
+// function handleClick()
+// {
+// console.log("hi");
+// history.go(0)
+// }
+
+
+
+
+
+
+
+
+//STORAGE OBJECT
+
+//1.local storage--
+// let email='vaish@gmail.com'
+// let pwd="vaish@09"
+
+// localStorage.setItem(email,pwd)
+
+// let gettingDatafromBrowser=localStorage.getItem('vaish@gmail.com')
+// console.log(gettingDatafromBrowser);
+
+//2.session storage
+let email='bhav@gmail.com'
+let pwd="bhav@09"
+
+sessionStorage.setItem(email,pwd)
+let gettingDatafromBrowser=sessionStorage.getItem(email)
+console.log(gettingDatafromBrowser);
 
 
 
