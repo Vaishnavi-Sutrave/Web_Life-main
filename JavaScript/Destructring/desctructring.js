@@ -9,7 +9,7 @@ let userData={
     first_name:"somu",
     last_name:'raj',
     age:30,
-    IsLoggedIn:true
+    IsLoggedIn:true 
 }
 let {first_name,IsLoggedIn,last_name}=userData
 let {first_name:fn,IsLoggedIn:is,last_name:ln}=userData

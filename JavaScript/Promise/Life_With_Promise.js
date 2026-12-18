@@ -9,12 +9,12 @@
 
 // //1.traditional way to handle promise-
 // // //-i.then()--used to handle resolve, ii.catch()--used to handle reject
-// // myPromise.then((data)=>{
-// //     console.log(data);
-// //     }).catch((err)=>{
-// //         console.log(err);
+// myPromise.then((data)=>{
+//     console.log(data);
+//     }).catch((err)=>{
+//         console.log(err);
         
-// //     })
+//     })
 
 
 
@@ -34,7 +34,7 @@
 //     }
     
 // }
-// HandlingMyownPromise()
+//  HandlingMyownPromise()
 
 //create a promise of boolean data 
 
@@ -129,63 +129,60 @@
 // )
 
 //0RDERING A FOOD USING ASYNC AND AWAIT
-function orderfood()
-{
-    return new Promise((resolve, reject) => {
-         setTimeout(()=>{
-        console.log("order is placed");
-        resolve()
+// function orderfood()
+// {
+//     return new Promise((resolve, reject) => {
+//          setTimeout(()=>{
+//         console.log("order is placed");
+//         resolve()   
         
-    },2000)
+//     },2000)
    
         
-});
-}
-function preparefood()
-{
-    return new Promise((resolve, reject) => {
-    setTimeout(()=>{
-        console.log("food is prepared");
-        resolve()
+// });
+// }
+// function preparefood()
+// {
+//     return new Promise((resolve, reject) => {
+//     setTimeout(()=>{
+//         console.log("food is prepared");
+//         resolve()
         
-},4000)
-});
-}
-function payment()
-{
-     return new Promise((resolve, reject) => {
-    setTimeout(()=>{
-        console.log("Payment Succesfull");
-        resolve()
-        
-        
-    },2000)
-});
-}
-function takeAway()
-{
-    return new Promise((resolve, reject) => {
-    setTimeout(()=>{
-        console.log("Your order is ready to take");
-        resolve()
+// },4000)
+// });
+// }
+// function payment()
+// {
+//      return new Promise((resolve, reject) => {
+//     setTimeout(()=>{
+//         console.log("Payment Succesfull");
+//         resolve()
         
         
-},3000)
-});
-}
-async function processOrder() {
-  try {
-    await orderfood();
-    await preparefood();
-    await payment();
-    await takeAway();
-    console.log("enjoy ur meal");
-  } catch (error) {
-    console.error("Order failed:", error);
-  }
-}
-
-processOrder();
+//     },2000)
+// });
+// }
+// function takeAway()
+// {
+//     return new Promise((resolve, reject) => {
+//     setTimeout(()=>{
+//         console.log("Your order is ready to take");
+//         resolve()
+        
+        
+// },3000)
+// });
+// }
+ 
+// async function HandlingMyownPromise()
+// {
+//     await orderfood()
+//     await preparefood()
+//     await takeAway()
+//     console.log("Enjoy your food");
+    
+// }
+// HandlingMyownPromise()
 
 
 

@@ -30,14 +30,14 @@
 //clearTimeout--stops a timeout set by setTimeout
 // clearTimeout(handlingData,2000)
 
-let interval=setInterval(()=>{
-    console.log("program.....");
+// let interval=setInterval(()=>{
+//     console.log("program.....");
     
-})
-setTimeout(()=>{
-    clearInterval(interval)
-},5000)
-console.log("Dealing with imp Data");
-console.log("Program Ended");
+// })
+// setTimeout(()=>{
+//     clearInterval(interval)
+// },5000)
+// console.log("Dealing with imp Data");
+// console.log("Program Ended");
 
-console.log("");
+// console.log(""); 
