@@ -257,6 +257,11 @@
 // let data="Divya Sharma"
 // console.log(data.lastIndexOf("a"));
 
+//function definition
+//function declartion
+//function call
+
+
 
 
 

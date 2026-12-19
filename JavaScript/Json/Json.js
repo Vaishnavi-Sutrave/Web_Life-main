@@ -33,7 +33,7 @@
 // Converts data into JSON format	                Converts JSON into JS object
 
 // Used to send data	                            Used to read received data
-  
+
 
 
 
